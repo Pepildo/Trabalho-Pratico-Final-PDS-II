@@ -1,0 +1,65 @@
+\doxysection{Questao.\+hpp}
+\hypertarget{_questao_8hpp_source}{}\label{_questao_8hpp_source}\index{include/Questao.hpp@{include/Questao.hpp}}
+\mbox{\hyperlink{_questao_8hpp}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ QUESTAO\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ QUESTAO\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <iosfwd>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3}{Questao}}\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}{DIFICULDADE\_MIN}}\ =\ 1;}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a04d00742cd0cb5d7f237251abcaf8a51}{DIFICULDADE\_MAX}}\ =\ 5;}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \ \ \ \ \mbox{\hyperlink{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3}{Questao}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3}{Questao}}(std::string\ \mbox{\hyperlink{class_questao_af4c48179d630400b375397c9f4823cbb}{enunciado}},}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ \ \ \ \ std::vector<std::string>\ \mbox{\hyperlink{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb}{alternativas}},}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a343c7aae4aaa8445714be2cedd0d43ce}{indiceCorreta}},}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{class_questao_a8991e760daceee7b1ba41af1ff7754f5}{disciplina}},}
+\DoxyCodeLine{00019\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a1c5b981f163c0341eb4e926da7afaa10}{dificuldade}});}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{comment}{//\ ===\ Getters\ ===}}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{class_questao_af4c48179d630400b375397c9f4823cbb}{enunciado}}()\ \ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_questao_abd9503f2613b20bc05bbfe5d676486b7}{m\_enunciado}};\ \}}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{class_questao_a8991e760daceee7b1ba41af1ff7754f5}{disciplina}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_questao_a10cfcba1dfe95014d0d21a2b790c87f2}{m\_disciplina}};\ \}}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{const}\ std::vector<std::string>\&\ \mbox{\hyperlink{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb}{alternativas}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_questao_ab8fcd113866e46260fbedc39eab5f737}{m\_alternativas}};\ \}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a343c7aae4aaa8445714be2cedd0d43ce}{indiceCorreta}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_questao_a832a2d61fff9077c7c9bd1c0746bb15e}{m\_indiceCorreta}};\ \}}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a1c5b981f163c0341eb4e926da7afaa10}{dificuldade}}()\ \ \ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{class_questao_a4000287fa0140b3009390ae12fa3a9fa}{m\_dificuldade}};\ \}}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{comment}{//\ ===\ Setters\ (com\ validação)\ ===}}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_aa703d7ab61ca2f484fede8a893913336}{setEnunciado}}(\textcolor{keyword}{const}\ std::string\&\ s);}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_ad104145d35c8f2f252d5fafc9bf9dd28}{setDisciplina}}(\textcolor{keyword}{const}\ std::string\&\ s);}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_a7b88fe534b2418d11c7b35cf2043261e}{setAlternativas}}(\textcolor{keyword}{const}\ std::vector<std::string>\&\ alts);}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_a3c3890402701f2ff35b66efa0072a341}{setIndiceCorreta}}(\textcolor{keywordtype}{int}\ idx);}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_ae31435f33bf686d634e507cbbf73cc3d}{setDificuldade}}(\textcolor{keywordtype}{int}\ d);}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{comment}{//\ ===\ Edição\ de\ alternativas\ ===}}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_ac221023f9e6c88b5f45e5cf41d64f8e2}{adicionarAlternativa}}(\textcolor{keyword}{const}\ std::string\&\ texto);}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_aa4f7ceda0a56b4db6a9eefb54b4a9be0}{editarAlternativa}}(\textcolor{keywordtype}{size\_t}\ idx,\ \textcolor{keyword}{const}\ std::string\&\ texto);}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_aaa0f61602df766e8b24aa24bf1b48230}{removerAlternativa}}(\textcolor{keywordtype}{size\_t}\ idx);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{comment}{//\ ===\ I/O\ ===}}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_a00d04a434a2e885bb0529beef141a394}{exibir}}(std::ostream\&\ out,\ \textcolor{keywordtype}{bool}\ mostrarResposta\ =\ \textcolor{keyword}{false})\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_questao}{Questao}}\ \mbox{\hyperlink{class_questao_accfe0846d4a838c7fe9eb0e55eba69a1}{lerDoIstream}}(std::istream\&\ in,\ std::ostream\&\ out);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00045\ \ \ \ \ std::string\ \mbox{\hyperlink{class_questao_abd9503f2613b20bc05bbfe5d676486b7}{m\_enunciado}};}
+\DoxyCodeLine{00046\ \ \ \ \ std::vector<std::string>\ \mbox{\hyperlink{class_questao_ab8fcd113866e46260fbedc39eab5f737}{m\_alternativas}};}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a832a2d61fff9077c7c9bd1c0746bb15e}{m\_indiceCorreta}}\{-\/1\};}
+\DoxyCodeLine{00048\ \ \ \ \ std::string\ \mbox{\hyperlink{class_questao_a10cfcba1dfe95014d0d21a2b790c87f2}{m\_disciplina}};}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_questao_a4000287fa0140b3009390ae12fa3a9fa}{m\_dificuldade}}\{\mbox{\hyperlink{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}{DIFICULDADE\_MIN}}\};}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{comment}{//\ validações\ internas}}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_ac440ffa7e3e4fcba9c46871cb602afff}{exigirNaoVazio}}(\textcolor{keyword}{const}\ std::string\&\ s,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ campo);}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_af5e4c52a476f6dcf3689a6444f2ac3ee}{exigirAlternativasValidas}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_questao_abc9ec9178ad3a750ddb89c4a73e11267}{exigirIndiceCorretoValido}}(\textcolor{keywordtype}{int}\ idx)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00055\ \};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ std::ostream\&\ \mbox{\hyperlink{_questao_8hpp_ada9363239cb53f6715d6492cfc86f6c0}{operator<<}}(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{class_questao}{Questao}}\&\ q);}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \textcolor{preprocessor}{\#endif\ }}
+
+\end{DoxyCode}
