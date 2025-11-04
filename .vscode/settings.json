@@ -1,0 +1,13 @@
+{
+  "files.associations": {
+    "*.hpp": "cpp",
+    "iosfwd": "cpp"
+  },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/include",
+    "${workspaceFolder}/src",
+    "${workspaceFolder}/**"
+  ],
+  "C_Cpp.default.intelliSenseMode": "gcc-x64",
+  "C_Cpp.default.compilerPath": "g++"
+}
