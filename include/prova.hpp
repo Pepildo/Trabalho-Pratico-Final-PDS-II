@@ -8,7 +8,7 @@
 #include "Questao.hpp"
 
 //Dependência Faltante
-#include "bancoDeQuestoes.hpp" 
+#include "BancoDeQuestoes.hpp" 
 
 /**
  * @class Prova
