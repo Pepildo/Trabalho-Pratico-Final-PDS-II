@@ -162,3 +162,18 @@ std::vector<Questao> BancoDeQuestoes::selecionarAleatorias(int qtd) const {
     return escolhidas;
 }
 
+std::vector<Questao> BancoDeQuestoes::filtrarQuestoes(const std::string& disciplina, int dificuldade) const {
+    std::vector<Questao> filtradas;
+
+    for (const auto& q : m_questoes) {
+        if ((disciplina.empty() || q.disciplina() == disciplina) &&
+            (dificuldade == -1 || q.dificuldade() == dificuldade)) 
+        {
+            filtradas.push_back(q);
+        }
+    }
+
+    return filtradas;
+}
+
+

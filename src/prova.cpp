@@ -34,16 +34,17 @@ bool Prova::gerarProvaAleatoria(BancoDeQuestoes& banco, int numQuestoes,
     
     // 1. Pedir ao BancoDeQuestoes as questões que batem com o filtro
     // depende da função do Fábio
-    std::vector<Questao> questoesFiltradas = banco.buscarQuestoes(disciplinaFiltro, dificuldadeFiltro);
+    std::vector<Questao> questoesFiltradas = banco.filtrarQuestoes(disciplinaFiltro, dificuldadeFiltro);
 
     // 2. Verificar se temos questões suficientes
-    if (questoesFiltradas.size() < numQuestoes) {
-        std::cerr << "Erro: Nao ha questoes suficientes no banco (" 
-                  << questoesFiltradas.size() 
-                  << ") para gerar a prova com "
-                  << numQuestoes << " questoes." << std::endl;
-        return false; // Falha
-    }
+// 2. Verificar se temos questões suficientes
+if (static_cast<int>(questoesFiltradas.size()) < numQuestoes) {
+    std::cerr << "Erro: Nao ha questoes suficientes no banco (" 
+              << questoesFiltradas.size() 
+              << ") para gerar a prova com "
+              << numQuestoes << " questoes." << std::endl;
+    return false; // Falha
+}
 
     // 3. Embaralhar as questões filtradas
     // Obter uma semente (seed) aleatória baseada no tempo

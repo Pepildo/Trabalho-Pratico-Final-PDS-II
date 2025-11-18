@@ -1,0 +1,17 @@
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -I include
+
+SRC = $(wildcard src/*.cpp)
+OBJ = $(SRC:.cpp=.o)
+TARGET = programa
+
+all: $(TARGET)
+
+$(TARGET): $(OBJ)
+	$(CXX) $(OBJ) -o $(TARGET)
+
+src/%.o: src/%.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+clean:
+	del /Q src\*.o $(TARGET).exe 2>nul || true

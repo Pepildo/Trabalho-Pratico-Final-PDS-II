@@ -34,6 +34,9 @@ public:
     std::vector<int> buscarPorDisciplina(const std::string& disc) const;
     std::vector<int> buscarPorDificuldade(int dif) const;
 
+    std::vector<Questao> filtrarQuestoes(const std::string& disciplina, int dificuldade) const;
+
+
     // Seleção aleatória
     std::vector<Questao> selecionarAleatorias(int qtd) const;
 };

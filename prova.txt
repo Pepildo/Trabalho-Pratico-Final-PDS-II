@@ -1,0 +1,142 @@
+========================================
+        Prova Gerada Automaticamente
+========================================
+
+Instituicao: [Nome da Instituicao]
+Professor(a): [Nome do Professor]
+Aluno(a): ______________________________
+
+----------------------------------------
+
+--- Questao 1 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+A camada de ozonio protege contra?
+Alternativas:
+  (A) Luz visivel
+  (B) Raios UV
+  (C) Calor
+  (D) Som
+
+
+--- Questao 2 ---
+[Disciplina] Geografia  |  [Dificuldade] 2
+Enunciado:
+O deserto mais frio do mundo e?
+Alternativas:
+  (A) Saara
+  (B) Gobi
+  (C) Atacama
+  (D) Antartida
+
+
+--- Questao 3 ---
+[Disciplina] Geografia  |  [Dificuldade] 2
+Enunciado:
+Qual e a placa tectonica onde fica o Brasil?
+Alternativas:
+  (A) Sul-Americana
+  (B) Nazca
+  (C) Caribe
+  (D) Pacifica
+
+
+--- Questao 4 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+Qual e o maior continente?
+Alternativas:
+  (A) Asia
+  (B) Africa
+  (C) Europa
+  (D) America
+
+
+--- Questao 5 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+O clima equatorial e geralmente?
+Alternativas:
+  (A) Seco
+  (B) Frio
+  (C) Umido e quente
+  (D) Arido
+
+
+--- Questao 6 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+Qual desses e um pais da Africa?
+Alternativas:
+  (A) Chile
+  (B) Gana
+  (C) Canada
+  (D) India
+
+
+--- Questao 7 ---
+[Disciplina] Geografia  |  [Dificuldade] 2
+Enunciado:
+Qual e a capital da Australia?
+Alternativas:
+  (A) Sydney
+  (B) Melbourne
+  (C) Camberra
+  (D) Perth
+
+
+--- Questao 8 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+Qual estado brasileiro e o maior em area?
+Alternativas:
+  (A) Sao Paulo
+  (B) Amazonas
+  (C) Mato Grosso
+  (D) Bahia
+
+
+--- Questao 9 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+O Brasil fica em qual continente?
+Alternativas:
+  (A) Asia
+  (B) America
+  (C) Europa
+  (D) Africa
+
+
+--- Questao 10 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+Qual e o maior pais do mundo?
+Alternativas:
+  (A) China
+  (B) EUA
+  (C) Russia
+  (D) Canada
+
+
+--- Questao 11 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+A linha do Equador divide a Terra em?
+Alternativas:
+  (A) Norte/Sul
+  (B) Leste/Oeste
+  (C) Asia/Europa
+  (D) Africa/Europa
+
+
+--- Questao 12 ---
+[Disciplina] Geografia  |  [Dificuldade] 1
+Enunciado:
+Qual e a capital da Argentina?
+Alternativas:
+  (A) Lima
+  (B) Santiago
+  (C) Buenos Aires
+  (D) Rosario
+
+
