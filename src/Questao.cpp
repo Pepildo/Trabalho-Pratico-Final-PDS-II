@@ -106,10 +106,18 @@ void Questao::exibir(std::ostream& out, bool mostrarResposta) const {
         << "  |  [Dificuldade] " << m_dificuldade << "\n";
     out << "Enunciado:\n" << m_enunciado << "\n";
     out << "Alternativas:\n";
+
+    // Letras para alternativas (A, B, C, D...)
+    const char letras[] = { 'A', 'B', 'C', 'D', 'E', 'F' };
+
     for (size_t i = 0; i < m_alternativas.size(); ++i) {
-        out << "  (" << i << ") " << m_alternativas[i];
+        char letra = letras[i];
+
+        out << "  (" << letra << ") " << m_alternativas[i];
+
         if (mostrarResposta && static_cast<int>(i) == m_indiceCorreta)
             out << "  <- correta";
+
         out << "\n";
     }
 }

@@ -1,0 +1,261 @@
+\doxysection{Referência à classe Questao}
+\hypertarget{class_questao}{}\label{class_questao}\index{Questao@{Questao}}
+
+
+{\ttfamily \#include $<$Questao.\+hpp$>$}
+
+\doxysubsubsection*{Membros públicos}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3}{Questao}} ()=default
+\item 
+\mbox{\hyperlink{class_questao_afe9723b647a26024e9eab2d4577a6966}{Questao}} (std\+::string \mbox{\hyperlink{class_questao_af4c48179d630400b375397c9f4823cbb}{enunciado}}, std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb}{alternativas}}, int \mbox{\hyperlink{class_questao_a343c7aae4aaa8445714be2cedd0d43ce}{indice\+Correta}}, std\+::string \mbox{\hyperlink{class_questao_a8991e760daceee7b1ba41af1ff7754f5}{disciplina}}, int \mbox{\hyperlink{class_questao_a1c5b981f163c0341eb4e926da7afaa10}{dificuldade}})
+\item 
+const std\+::string \& \mbox{\hyperlink{class_questao_af4c48179d630400b375397c9f4823cbb}{enunciado}} () const noexcept
+\item 
+const std\+::string \& \mbox{\hyperlink{class_questao_a8991e760daceee7b1ba41af1ff7754f5}{disciplina}} () const noexcept
+\item 
+const std\+::vector$<$ std\+::string $>$ \& \mbox{\hyperlink{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb}{alternativas}} () const noexcept
+\item 
+int \mbox{\hyperlink{class_questao_a343c7aae4aaa8445714be2cedd0d43ce}{indice\+Correta}} () const noexcept
+\item 
+int \mbox{\hyperlink{class_questao_a1c5b981f163c0341eb4e926da7afaa10}{dificuldade}} () const noexcept
+\item 
+void \mbox{\hyperlink{class_questao_aa703d7ab61ca2f484fede8a893913336}{set\+Enunciado}} (const std\+::string \&s)
+\item 
+void \mbox{\hyperlink{class_questao_ad104145d35c8f2f252d5fafc9bf9dd28}{set\+Disciplina}} (const std\+::string \&s)
+\item 
+void \mbox{\hyperlink{class_questao_a7b88fe534b2418d11c7b35cf2043261e}{set\+Alternativas}} (const std\+::vector$<$ std\+::string $>$ \&alts)
+\item 
+void \mbox{\hyperlink{class_questao_a3c3890402701f2ff35b66efa0072a341}{set\+Indice\+Correta}} (int idx)
+\item 
+void \mbox{\hyperlink{class_questao_ae31435f33bf686d634e507cbbf73cc3d}{set\+Dificuldade}} (int d)
+\item 
+void \mbox{\hyperlink{class_questao_ac221023f9e6c88b5f45e5cf41d64f8e2}{adicionar\+Alternativa}} (const std\+::string \&texto)
+\item 
+void \mbox{\hyperlink{class_questao_aa4f7ceda0a56b4db6a9eefb54b4a9be0}{editar\+Alternativa}} (size\+\_\+t idx, const std\+::string \&texto)
+\item 
+void \mbox{\hyperlink{class_questao_aaa0f61602df766e8b24aa24bf1b48230}{remover\+Alternativa}} (size\+\_\+t idx)
+\item 
+void \mbox{\hyperlink{class_questao_a00d04a434a2e885bb0529beef141a394}{exibir}} (std\+::ostream \&out, bool mostrar\+Resposta=false) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros públicos estáticos}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_questao}{Questao}} \mbox{\hyperlink{class_questao_accfe0846d4a838c7fe9eb0e55eba69a1}{ler\+Do\+Istream}} (std\+::istream \&in, std\+::ostream \&out)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributos Públicos Estáticos}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr int \mbox{\hyperlink{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}{DIFICULDADE\+\_\+\+MIN}} = 1
+\item 
+static constexpr int \mbox{\hyperlink{class_questao_a04d00742cd0cb5d7f237251abcaf8a51}{DIFICULDADE\+\_\+\+MAX}} = 5
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros privados}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_questao_af5e4c52a476f6dcf3689a6444f2ac3ee}{exigir\+Alternativas\+Validas}} () const
+\item 
+void \mbox{\hyperlink{class_questao_abc9ec9178ad3a750ddb89c4a73e11267}{exigir\+Indice\+Correto\+Valido}} (int idx) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Membros privados estáticos}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{class_questao_ac440ffa7e3e4fcba9c46871cb602afff}{exigir\+Nao\+Vazio}} (const std\+::string \&s, const char \texorpdfstring{$\ast$}{*}campo)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atributos Privados}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{class_questao_abd9503f2613b20bc05bbfe5d676486b7}{m\+\_\+enunciado}}
+\item 
+std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_questao_ab8fcd113866e46260fbedc39eab5f737}{m\+\_\+alternativas}}
+\item 
+int \mbox{\hyperlink{class_questao_a832a2d61fff9077c7c9bd1c0746bb15e}{m\+\_\+indice\+Correta}} \{-\/1\}
+\item 
+std\+::string \mbox{\hyperlink{class_questao_a10cfcba1dfe95014d0d21a2b790c87f2}{m\+\_\+disciplina}}
+\item 
+int \mbox{\hyperlink{class_questao_a4000287fa0140b3009390ae12fa3a9fa}{m\+\_\+dificuldade}} \{\mbox{\hyperlink{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}{DIFICULDADE\+\_\+\+MIN}}\}
+\end{DoxyCompactItemize}
+
+
+\label{doc-constructors}
+\Hypertarget{class_questao_doc-constructors}
+\doxysubsection{Documentação dos Construtores \& Destrutor}
+\Hypertarget{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3}\index{Questao@{Questao}!Questao@{Questao}}
+\index{Questao@{Questao}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{Questao()}{Questao()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_questao_ab0a190aae3caf0b0d992d1f3c8b3d2b3} 
+Questao\+::\+Questao (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+\Hypertarget{class_questao_afe9723b647a26024e9eab2d4577a6966}\index{Questao@{Questao}!Questao@{Questao}}
+\index{Questao@{Questao}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{Questao()}{Questao()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_questao_afe9723b647a26024e9eab2d4577a6966} 
+Questao\+::\+Questao (\begin{DoxyParamCaption}\item[{std\+::string}]{enunciado}{, }\item[{std\+::vector$<$ std\+::string $>$}]{alternativas}{, }\item[{int}]{indice\+Correta}{, }\item[{std\+::string}]{disciplina}{, }\item[{int}]{dificuldade}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_questao_doc-func-members}
+\doxysubsection{Documentação das funções}
+\Hypertarget{class_questao_ac221023f9e6c88b5f45e5cf41d64f8e2}\index{Questao@{Questao}!adicionarAlternativa@{adicionarAlternativa}}
+\index{adicionarAlternativa@{adicionarAlternativa}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{adicionarAlternativa()}{adicionarAlternativa()}}
+{\footnotesize\ttfamily \label{class_questao_ac221023f9e6c88b5f45e5cf41d64f8e2} 
+void Questao\+::adicionar\+Alternativa (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{texto}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb}\index{Questao@{Questao}!alternativas@{alternativas}}
+\index{alternativas@{alternativas}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{alternativas()}{alternativas()}}
+{\footnotesize\ttfamily \label{class_questao_a3bbc59b2a4fd15a154cb420cc9e3b9eb} 
+const std\+::vector$<$ std\+::string $>$ \& Questao\+::alternativas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+\Hypertarget{class_questao_a1c5b981f163c0341eb4e926da7afaa10}\index{Questao@{Questao}!dificuldade@{dificuldade}}
+\index{dificuldade@{dificuldade}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{dificuldade()}{dificuldade()}}
+{\footnotesize\ttfamily \label{class_questao_a1c5b981f163c0341eb4e926da7afaa10} 
+int Questao\+::dificuldade (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+\Hypertarget{class_questao_a8991e760daceee7b1ba41af1ff7754f5}\index{Questao@{Questao}!disciplina@{disciplina}}
+\index{disciplina@{disciplina}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{disciplina()}{disciplina()}}
+{\footnotesize\ttfamily \label{class_questao_a8991e760daceee7b1ba41af1ff7754f5} 
+const std\+::string \& Questao\+::disciplina (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+\Hypertarget{class_questao_aa4f7ceda0a56b4db6a9eefb54b4a9be0}\index{Questao@{Questao}!editarAlternativa@{editarAlternativa}}
+\index{editarAlternativa@{editarAlternativa}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{editarAlternativa()}{editarAlternativa()}}
+{\footnotesize\ttfamily \label{class_questao_aa4f7ceda0a56b4db6a9eefb54b4a9be0} 
+void Questao\+::editar\+Alternativa (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{idx}{, }\item[{const std\+::string \&}]{texto}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_af4c48179d630400b375397c9f4823cbb}\index{Questao@{Questao}!enunciado@{enunciado}}
+\index{enunciado@{enunciado}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{enunciado()}{enunciado()}}
+{\footnotesize\ttfamily \label{class_questao_af4c48179d630400b375397c9f4823cbb} 
+const std\+::string \& Questao\+::enunciado (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+\Hypertarget{class_questao_a00d04a434a2e885bb0529beef141a394}\index{Questao@{Questao}!exibir@{exibir}}
+\index{exibir@{exibir}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{exibir()}{exibir()}}
+{\footnotesize\ttfamily \label{class_questao_a00d04a434a2e885bb0529beef141a394} 
+void Questao\+::exibir (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{out}{, }\item[{bool}]{mostrar\+Resposta}{ = {\ttfamily false}}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_questao_af5e4c52a476f6dcf3689a6444f2ac3ee}\index{Questao@{Questao}!exigirAlternativasValidas@{exigirAlternativasValidas}}
+\index{exigirAlternativasValidas@{exigirAlternativasValidas}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{exigirAlternativasValidas()}{exigirAlternativasValidas()}}
+{\footnotesize\ttfamily \label{class_questao_af5e4c52a476f6dcf3689a6444f2ac3ee} 
+void Questao\+::exigir\+Alternativas\+Validas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_abc9ec9178ad3a750ddb89c4a73e11267}\index{Questao@{Questao}!exigirIndiceCorretoValido@{exigirIndiceCorretoValido}}
+\index{exigirIndiceCorretoValido@{exigirIndiceCorretoValido}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{exigirIndiceCorretoValido()}{exigirIndiceCorretoValido()}}
+{\footnotesize\ttfamily \label{class_questao_abc9ec9178ad3a750ddb89c4a73e11267} 
+void Questao\+::exigir\+Indice\+Correto\+Valido (\begin{DoxyParamCaption}\item[{int}]{idx}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_ac440ffa7e3e4fcba9c46871cb602afff}\index{Questao@{Questao}!exigirNaoVazio@{exigirNaoVazio}}
+\index{exigirNaoVazio@{exigirNaoVazio}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{exigirNaoVazio()}{exigirNaoVazio()}}
+{\footnotesize\ttfamily \label{class_questao_ac440ffa7e3e4fcba9c46871cb602afff} 
+void Questao\+::exigir\+Nao\+Vazio (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{campo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{class_questao_a343c7aae4aaa8445714be2cedd0d43ce}\index{Questao@{Questao}!indiceCorreta@{indiceCorreta}}
+\index{indiceCorreta@{indiceCorreta}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{indiceCorreta()}{indiceCorreta()}}
+{\footnotesize\ttfamily \label{class_questao_a343c7aae4aaa8445714be2cedd0d43ce} 
+int Questao\+::indice\+Correta (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+\Hypertarget{class_questao_accfe0846d4a838c7fe9eb0e55eba69a1}\index{Questao@{Questao}!lerDoIstream@{lerDoIstream}}
+\index{lerDoIstream@{lerDoIstream}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{lerDoIstream()}{lerDoIstream()}}
+{\footnotesize\ttfamily \label{class_questao_accfe0846d4a838c7fe9eb0e55eba69a1} 
+\mbox{\hyperlink{class_questao}{Questao}} Questao\+::ler\+Do\+Istream (\begin{DoxyParamCaption}\item[{std\+::istream \&}]{in}{, }\item[{std\+::ostream \&}]{out}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\Hypertarget{class_questao_aaa0f61602df766e8b24aa24bf1b48230}\index{Questao@{Questao}!removerAlternativa@{removerAlternativa}}
+\index{removerAlternativa@{removerAlternativa}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{removerAlternativa()}{removerAlternativa()}}
+{\footnotesize\ttfamily \label{class_questao_aaa0f61602df766e8b24aa24bf1b48230} 
+void Questao\+::remover\+Alternativa (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{idx}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_a7b88fe534b2418d11c7b35cf2043261e}\index{Questao@{Questao}!setAlternativas@{setAlternativas}}
+\index{setAlternativas@{setAlternativas}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{setAlternativas()}{setAlternativas()}}
+{\footnotesize\ttfamily \label{class_questao_a7b88fe534b2418d11c7b35cf2043261e} 
+void Questao\+::set\+Alternativas (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ std\+::string $>$ \&}]{alts}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_ae31435f33bf686d634e507cbbf73cc3d}\index{Questao@{Questao}!setDificuldade@{setDificuldade}}
+\index{setDificuldade@{setDificuldade}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{setDificuldade()}{setDificuldade()}}
+{\footnotesize\ttfamily \label{class_questao_ae31435f33bf686d634e507cbbf73cc3d} 
+void Questao\+::set\+Dificuldade (\begin{DoxyParamCaption}\item[{int}]{d}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_ad104145d35c8f2f252d5fafc9bf9dd28}\index{Questao@{Questao}!setDisciplina@{setDisciplina}}
+\index{setDisciplina@{setDisciplina}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{setDisciplina()}{setDisciplina()}}
+{\footnotesize\ttfamily \label{class_questao_ad104145d35c8f2f252d5fafc9bf9dd28} 
+void Questao\+::set\+Disciplina (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_aa703d7ab61ca2f484fede8a893913336}\index{Questao@{Questao}!setEnunciado@{setEnunciado}}
+\index{setEnunciado@{setEnunciado}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{setEnunciado()}{setEnunciado()}}
+{\footnotesize\ttfamily \label{class_questao_aa703d7ab61ca2f484fede8a893913336} 
+void Questao\+::set\+Enunciado (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_questao_a3c3890402701f2ff35b66efa0072a341}\index{Questao@{Questao}!setIndiceCorreta@{setIndiceCorreta}}
+\index{setIndiceCorreta@{setIndiceCorreta}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{setIndiceCorreta()}{setIndiceCorreta()}}
+{\footnotesize\ttfamily \label{class_questao_a3c3890402701f2ff35b66efa0072a341} 
+void Questao\+::set\+Indice\+Correta (\begin{DoxyParamCaption}\item[{int}]{idx}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-variable-members}
+\Hypertarget{class_questao_doc-variable-members}
+\doxysubsection{Documentação dos dados membro}
+\Hypertarget{class_questao_a04d00742cd0cb5d7f237251abcaf8a51}\index{Questao@{Questao}!DIFICULDADE\_MAX@{DIFICULDADE\_MAX}}
+\index{DIFICULDADE\_MAX@{DIFICULDADE\_MAX}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{DIFICULDADE\_MAX}{DIFICULDADE\_MAX}}
+{\footnotesize\ttfamily \label{class_questao_a04d00742cd0cb5d7f237251abcaf8a51} 
+int Questao\+::\+DIFICULDADE\+\_\+\+MAX = 5\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+\Hypertarget{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}\index{Questao@{Questao}!DIFICULDADE\_MIN@{DIFICULDADE\_MIN}}
+\index{DIFICULDADE\_MIN@{DIFICULDADE\_MIN}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{DIFICULDADE\_MIN}{DIFICULDADE\_MIN}}
+{\footnotesize\ttfamily \label{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f} 
+int Questao\+::\+DIFICULDADE\+\_\+\+MIN = 1\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+\Hypertarget{class_questao_ab8fcd113866e46260fbedc39eab5f737}\index{Questao@{Questao}!m\_alternativas@{m\_alternativas}}
+\index{m\_alternativas@{m\_alternativas}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{m\_alternativas}{m\_alternativas}}
+{\footnotesize\ttfamily \label{class_questao_ab8fcd113866e46260fbedc39eab5f737} 
+std\+::vector$<$std\+::string$>$ Questao\+::m\+\_\+alternativas\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_a4000287fa0140b3009390ae12fa3a9fa}\index{Questao@{Questao}!m\_dificuldade@{m\_dificuldade}}
+\index{m\_dificuldade@{m\_dificuldade}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{m\_dificuldade}{m\_dificuldade}}
+{\footnotesize\ttfamily \label{class_questao_a4000287fa0140b3009390ae12fa3a9fa} 
+int Questao\+::m\+\_\+dificuldade \{\mbox{\hyperlink{class_questao_a75ce821bd8105d6f0bc85cf5d0a9470f}{DIFICULDADE\+\_\+\+MIN}}\}\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_a10cfcba1dfe95014d0d21a2b790c87f2}\index{Questao@{Questao}!m\_disciplina@{m\_disciplina}}
+\index{m\_disciplina@{m\_disciplina}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{m\_disciplina}{m\_disciplina}}
+{\footnotesize\ttfamily \label{class_questao_a10cfcba1dfe95014d0d21a2b790c87f2} 
+std\+::string Questao\+::m\+\_\+disciplina\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_abd9503f2613b20bc05bbfe5d676486b7}\index{Questao@{Questao}!m\_enunciado@{m\_enunciado}}
+\index{m\_enunciado@{m\_enunciado}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{m\_enunciado}{m\_enunciado}}
+{\footnotesize\ttfamily \label{class_questao_abd9503f2613b20bc05bbfe5d676486b7} 
+std\+::string Questao\+::m\+\_\+enunciado\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_questao_a832a2d61fff9077c7c9bd1c0746bb15e}\index{Questao@{Questao}!m\_indiceCorreta@{m\_indiceCorreta}}
+\index{m\_indiceCorreta@{m\_indiceCorreta}!Questao@{Questao}}
+\doxysubsubsection{\texorpdfstring{m\_indiceCorreta}{m\_indiceCorreta}}
+{\footnotesize\ttfamily \label{class_questao_a832a2d61fff9077c7c9bd1c0746bb15e} 
+int Questao\+::m\+\_\+indice\+Correta \{-\/1\}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+A documentação para esta classe foi gerada a partir dos seguintes ficheiros\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{_questao_8hpp}{Questao.\+hpp}}\item 
+src/\mbox{\hyperlink{_questao_8cpp}{Questao.\+cpp}}\end{DoxyCompactItemize}
