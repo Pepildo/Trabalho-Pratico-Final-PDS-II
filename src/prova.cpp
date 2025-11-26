@@ -1,129 +1,121 @@
 #include <iostream>
-#include <fstream>      // Para salvar arquivos (ofstream)
-#include <algorithm>    // Para embaralhar (std::shuffle)
-#include <random>       // Para o motor de aleatoriedade
-#include <chrono>       // Para a semente (seed) do shuffle
+#include <fstream>
+#include <algorithm>
+#include <random>
+#include <chrono>
 
 #include "prova.hpp"
 
 // Construtor
 Prova::Prova() {
-    this->m_titulo = "Prova (Sem Titulo)"; // Título padrão
+    m_titulo = "Prova (Sem Titulo)";
 }
 
 void Prova::setTitulo(const std::string& titulo) {
-    this->m_titulo = titulo;
+    if (titulo.find_first_not_of(" \t\r\n") == std::string::npos) {
+        std::cerr << "[Prova] Título vazio não permitido.\n";
+        return;
+    }
+    m_titulo = titulo;
 }
 
 void Prova::limparProva() {
-    this->m_listaDeQuestoes.clear();
+    m_listaDeQuestoes.clear();
 }
 
 void Prova::adicionarQuestao(const Questao& questao) {
-    this->m_listaDeQuestoes.push_back(questao);
+    m_listaDeQuestoes.push_back(questao);
 }
 
-/**
- * @brief IMPLEMENTAÇÃO REAL (Depende do BancoDeQuestoes)
- * Esta função usa o banco de questões para filtrar,
- * embaralhar e selecionar questões aleatoriamente.
- */
-bool Prova::gerarProvaAleatoria(BancoDeQuestoes& banco, int numQuestoes, 
-                                const std::string& disciplinaFiltro, 
-                                int dificuldadeFiltro) {
-    
-    // 1. Pedir ao BancoDeQuestoes as questões que batem com o filtro
-    // depende da função do Fábio
-    std::vector<Questao> questoesFiltradas = banco.filtrarQuestoes(disciplinaFiltro, dificuldadeFiltro);
-
-    // 2. Verificar se temos questões suficientes
-// 2. Verificar se temos questões suficientes
-if (static_cast<int>(questoesFiltradas.size()) < numQuestoes) {
-    std::cerr << "Erro: Nao ha questoes suficientes no banco (" 
-              << questoesFiltradas.size() 
-              << ") para gerar a prova com "
-              << numQuestoes << " questoes." << std::endl;
-    return false; // Falha
-}
-
-    // 3. Embaralhar as questões filtradas
-    // Obter uma semente (seed) aleatória baseada no tempo
-    unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
-    // Embaralhar o vetor
-    std::shuffle(questoesFiltradas.begin(), questoesFiltradas.end(), std::default_random_engine(seed));
-
-    // 4. Limpar a prova atual (caso já exista uma)
-    this->limparProva();
-
-    // 5. Adicionar as 'numQuestoes' primeiras questões embaralhadas na prova
-    for (int i = 0; i < numQuestoes; i++) {
-        this->adicionarQuestao(questoesFiltradas[i]);
-    }
-
-    std::cout << "Prova gerada com sucesso com " << numQuestoes << " questoes." << std::endl;
-    return true; // Sucesso
-}
-
-
-/**
- * @brief IMPLEMENTAÇÃO REAL (Depende apenas da Questao)
- * Esta função JÁ DEVE FUNCIONAR, pois depende 
- * apenas da classe Questao (que você já tem).
- */
-bool Prova::exportarParaTXT(const std::string& nomeArquivo) {
-    
-    std::ofstream arquivo(nomeArquivo);
-    if (!arquivo.is_open()) {
-        std::cerr << "Erro ao abrir o arquivo " << nomeArquivo << " para escrita." << std::endl;
+bool Prova::gerarProvaAleatoria(
+    BancoDeQuestoes& banco,
+    int numQuestoes,
+    const std::string& disciplinaFiltro,
+    int dificuldadeFiltro
+) {
+    if (numQuestoes <= 0) {
+        std::cerr << "[Prova] Número de questões deve ser maior que zero.\n";
         return false;
     }
 
-    // Cabeçalho da Prova
-    arquivo << "========================================\n";
-    arquivo << "        " << this->m_titulo << "\n";
-    arquivo << "========================================\n\n";
-    arquivo << "Instituicao: [Nome da Instituicao]\n";
-    arquivo << "Professor(a): [Nome do Professor]\n";
-    arquivo << "Aluno(a): ______________________________\n\n";
-    arquivo << "----------------------------------------\n\n";
+    // 1. Filtrar questões
+    std::vector<Questao> questoesFiltradas =
+        banco.filtrarQuestoes(disciplinaFiltro, dificuldadeFiltro);
 
-
-    // 4. Iterar sobre a listaDeQuestoes e escrever cada uma
-    int i = 1;
-    for (const Questao& q : this->m_listaDeQuestoes) {
-        
-        arquivo << "--- Questao " << i << " ---\n";
-        
-        // Reusando o método 'exibir' da classe Questao (do Bruno)
-        // O parâmetro 'false' é para NÃO mostrar a resposta na prova.
-        q.exibir(arquivo, false); 
-        
-        arquivo << "\n\n"; // Espaço entre as questões
-        i++;
+    if (questoesFiltradas.empty()) {
+        std::cerr << "[Prova] Nenhuma questão encontrada pelos filtros aplicados.\n";
+        return false;
     }
 
-    arquivo.close();
-    std::cout << "Prova exportada com sucesso para " << nomeArquivo << std::endl;
+    if ((int)questoesFiltradas.size() < numQuestoes) {
+        std::cerr << "[Prova] Questões insuficientes: "
+                  << questoesFiltradas.size()
+                  << " disponíveis, mas " << numQuestoes
+                  << " foram solicitadas.\n";
+        return false;
+    }
+
+    // 2. Embaralhar com random engine adequado
+    unsigned seed = std::chrono::high_resolution_clock::now()
+                        .time_since_epoch().count();
+    std::mt19937 rng(seed);
+    std::shuffle(questoesFiltradas.begin(), questoesFiltradas.end(), rng);
+
+    // 3. Limpar prova atual
+    limparProva();
+
+    // 4. Selecionar as primeiras 'numQuestoes'
+    m_listaDeQuestoes.reserve(numQuestoes);
+    for (int i = 0; i < numQuestoes; ++i) {
+        m_listaDeQuestoes.push_back(questoesFiltradas[i]);
+    }
+
+    std::cout << "[Prova] Prova gerada com " << numQuestoes
+              << " questões.\n";
     return true;
 }
 
-/**
- * @brief IMPLEMENTAÇÃO REAL (Depende apenas da Questao)
- * Função auxiliar para testes.
- */
-void Prova::exibirProvaNoConsole() {
-    std::cout << "\n--- Exibindo Prova no Console ---\n";
-    std::cout << "Titulo: " << this->m_titulo << std::endl;
-    std::cout << "Total de Questoes: " << this->m_listaDeQuestoes.size() << std::endl << std::endl;
+bool Prova::exportarParaTXT(const std::string& nomeArquivo) {
+    if (m_listaDeQuestoes.empty()) {
+        std::cerr << "[Prova] Não é possível exportar prova vazia.\n";
+        return false;
+    }
 
-    int i = 1;
-    for (const Questao& q : this->m_listaDeQuestoes) {
-        std::cout << "--- Questao " << i << " ---" << std::endl;
-        
-        // Reusando o método 'exibir' do Bruno, mas mandando para o 'std::cout'
+    std::ofstream arquivo(nomeArquivo);
+    if (!arquivo.is_open()) {
+        std::cerr << "[Prova] Falha ao abrir arquivo: " << nomeArquivo << "\n";
+        return false;
+    }
+
+    arquivo << "========================================\n";
+    arquivo << "        " << m_titulo << "\n";
+    arquivo << "========================================\n\n";
+    arquivo << "Instituicao: ___________________________\n";
+    arquivo << "Professor(a): __________________________\n";
+    arquivo << "Aluno(a): ______________________________\n\n";
+    arquivo << "----------------------------------------\n\n";
+
+    int numero = 1;
+    for (const Questao& q : m_listaDeQuestoes) {
+        arquivo << "--- Questao " << numero++ << " ---\n";
+        q.exibir(arquivo, false);
+        arquivo << "\n\n";
+    }
+
+    std::cout << "[Prova] Prova exportada para '" << nomeArquivo << "'.\n";
+    return true;
+}
+
+void Prova::exibirProvaNoConsole() {
+    std::cout << "\n--- Exibindo Prova ---\n";
+    std::cout << "Titulo: " << m_titulo << "\n";
+    std::cout << "Total de Questoes: " << m_listaDeQuestoes.size()
+              << "\n\n";
+
+    int numero = 1;
+    for (const Questao& q : m_listaDeQuestoes) {
+        std::cout << "--- Questao " << numero++ << " ---\n";
         q.exibir(std::cout, false);
-        
         std::cout << "\n";
-        i++;
     }
 }
