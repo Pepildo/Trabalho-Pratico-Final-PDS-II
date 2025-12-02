@@ -53,18 +53,18 @@ void Professor::exibirMenu() {
             std::string disc;
             int qtd = 0;
 
-            std::cout << "Disciplina (exatamente como no cadastro): ";
+            std::cout << "Disciplina : ";
             std::getline(std::cin, disc);
 
        
             try {
                 if (!disc.empty() && !banco.existeDisciplina(disc)) {
           
-                    throw std::invalid_argument("ERRO IMEDIATO: A disciplina '" + disc + "' nao existe no banco de questoes. Verifique a grafia.");
+                    throw std::invalid_argument("A disciplina '" + disc + "' nao existe no banco de questoes. Verifique a grafia.");
                 }
 
                 std::cout << "Quantidade de questoes: ";
-                if (!(std::cin >> qtd)) throw std::invalid_argument("Quantidade invalida (nao numerica).");
+                if (!(std::cin >> qtd)) throw std::invalid_argument("Quantidade invalida.");
                 limparBuffer();
 
                 Prova prova;
