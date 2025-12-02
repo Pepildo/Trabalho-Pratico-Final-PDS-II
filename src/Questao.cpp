@@ -36,6 +36,7 @@ Questao::Questao(std::string enunciado,
   m_disciplina(std::move(disciplina)),
   m_dificuldade(dificuldade)
 {
+    // Usa os setters para garantir todas as validações
     setEnunciado(m_enunciado);
     setDisciplina(m_disciplina);
     setAlternativas(m_alternativas);
@@ -56,9 +57,12 @@ void Questao::setDisciplina(const std::string& s) {
 void Questao::setAlternativas(const std::vector<std::string>& alts) {
     if (alts.size() < 2)
         throw invalid_argument("Forneça pelo menos 2 alternativas.");
+
     for (const auto& a : alts)
         exigirNaoVazio(a, "alternativa");
+
     m_alternativas = alts;
+
     if (m_indiceCorreta != -1)
         exigirIndiceCorretoValido(m_indiceCorreta);
 }
@@ -107,11 +111,8 @@ void Questao::exibir(std::ostream& out, bool mostrarResposta) const {
     out << "Enunciado:\n" << m_enunciado << "\n";
     out << "Alternativas:\n";
 
-    // Letras para alternativas (A, B, C, D...)
-    const char letras[] = { 'A', 'B', 'C', 'D', 'E', 'F' };
-
     for (size_t i = 0; i < m_alternativas.size(); ++i) {
-        char letra = letras[i];
+        char letra = static_cast<char>('A' + i);
 
         out << "  (" << letra << ") " << m_alternativas[i];
 
@@ -127,14 +128,35 @@ Questao Questao::lerDoIstream(std::istream& in, std::ostream& out) {
     std::string linha;
 
     out << "== Cadastro de Questão ==\n";
-    out << "Disciplina: ";
-    std::getline(in, linha);
-    q.setDisciplina(linha);
 
-    out << "Dificuldade (" << DIFICULDADE_MIN << "-" << DIFICULDADE_MAX << "): ";
-    std::getline(in, linha);
-    q.setDificuldade(std::stoi(linha));
+    // Disciplina
+    while (true) {
+        out << "Disciplina: ";
+        std::getline(in, linha);
+        try {
+            q.setDisciplina(linha);
+            break;
+        } catch (const std::exception& e) {
+            out << "Valor inválido: " << e.what() << "\n";
+        }
+    }
 
+    // Dificuldade
+    while (true) {
+        out << "Dificuldade (" << DIFICULDADE_MIN << "-" << DIFICULDADE_MAX << "): ";
+        std::getline(in, linha);
+        try {
+            int d = std::stoi(linha);
+            q.setDificuldade(d);
+            break;
+        } catch (const std::exception& e) {
+            out << "Valor inválido: " << e.what()
+                << "  (use um número entre " << DIFICULDADE_MIN
+                << " e " << DIFICULDADE_MAX << ")\n";
+        }
+    }
+
+    // Enunciado
     out << "Enunciado (finalize com '---'):\n";
     std::string enun, tmp;
     while (std::getline(in, tmp)) {
@@ -142,10 +164,25 @@ Questao Questao::lerDoIstream(std::istream& in, std::ostream& out) {
         if (!enun.empty()) enun += "\n";
         enun += tmp;
     }
-    q.setEnunciado(enun);
+    while (true) {
+        try {
+            q.setEnunciado(enun);
+            break;
+        } catch (const std::exception& e) {
+            out << "Enunciado inválido: " << e.what() << "\n";
+            out << "Digite novamente o enunciado (finalize com '---'):\n";
+            enun.clear();
+            while (std::getline(in, tmp)) {
+                if (tmp == "---") break;
+                if (!enun.empty()) enun += "\n";
+                enun += tmp;
+            }
+        }
+    }
 
-    out << "Digite alternativas (mínimo 2). Linha vazia para encerrar:\n";
+    // Alternativas
     std::vector<std::string> alts;
+    out << "Digite alternativas (mínimo 2). Linha vazia para encerrar:\n";
     while (true) {
         out << "Alternativa #" << alts.size() << ": ";
         std::getline(in, linha);
@@ -154,13 +191,27 @@ Questao Questao::lerDoIstream(std::istream& in, std::ostream& out) {
             out << "Necessárias ao menos 2 alternativas.\n";
             continue;
         }
-        alts.push_back(linha);
+        try {
+            exigirNaoVazio(linha, "alternativa");
+            alts.push_back(linha);
+        } catch (const std::exception& e) {
+            out << "Alternativa inválida: " << e.what() << "\n";
+        }
     }
     q.setAlternativas(alts);
 
-    out << "Índice da correta [0.." << (alts.size()-1) << "]: ";
-    std::getline(in, linha);
-    q.setIndiceCorreta(std::stoi(linha));
+    // Índice da correta
+    while (true) {
+        out << "Índice da correta [0.." << (alts.size() - 1) << "]: ";
+        std::getline(in, linha);
+        try {
+            int idx = std::stoi(linha);
+            q.setIndiceCorreta(idx);
+            break;
+        } catch (const std::exception& e) {
+            out << "Valor inválido: " << e.what() << "\n";
+        }
+    }
 
     return q;
 }
@@ -169,3 +220,4 @@ std::ostream& operator<<(std::ostream& os, const Questao& q) {
     q.exibir(os, false);
     return os;
 }
+
