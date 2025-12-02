@@ -289,3 +289,15 @@ std::vector<Questao> BancoDeQuestoes::filtrarQuestoes(const std::string& discipl
 
     return filtradas;
 }
+
+bool BancoDeQuestoes::existeDisciplina(const std::string& disciplina) const {
+    
+    if (disciplina.empty()) return true; 
+
+    for (const auto& q : m_questoes) {
+        if (q.disciplina() == disciplina) {
+            return true;
+        }
+    }
+    return false;
+}
