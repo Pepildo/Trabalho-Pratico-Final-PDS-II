@@ -1,53 +1,52 @@
 Quanto e 11+7?|Matematica|1|15|17|18|19|2
-Quanto e 14–9?|Matematica|1|3|4|5|6|1
-Quanto e 9×9?|Matematica|1|72|81|90|99|1
-Quanto e 64÷8?|Matematica|1|6|7|8|9|2
+Quanto e 14-9?|Matematica|1|3|4|5|6|1
+Quanto e 9x9?|Matematica|1|72|81|90|99|1
+Quanto e 64/8?|Matematica|1|6|7|8|9|2
 Qual e a raiz de 121?|Matematica|1|9|10|11|12|2
 Quanto e 25+37?|Matematica|1|52|62|72|82|0
-Quanto e 18×3?|Matematica|1|36|48|54|56|2
-Quanto e 100÷4?|Matematica|1|20|25|30|40|1
+Quanto e 18x3?|Matematica|1|36|48|54|56|2
+Quanto e 100/4?|Matematica|1|20|25|30|40|1
 Qual e o proximo numero da sequencia 2,4,6,8?|Matematica|1|9|10|11|12|1
-Quanto e 7³?|Matematica|2|243|343|125|512|1
-Quanto e 5²?|Matematica|1|20|25|15|30|1
-Quanto e 12×11?|Matematica|1|121|132|144|112|1
+Quanto e 7^3?|Matematica|2|243|343|125|512|1
+Quanto e 5^2?|Matematica|1|20|25|15|30|1
+Quanto e 12x11?|Matematica|1|121|132|144|112|1
 Qual e o quadrado de 16?|Matematica|1|256|216|196|144|0
-Quanto e 90÷9?|Matematica|1|9|10|11|12|0
-Quanto e 3×27?|Matematica|2|81|72|90|93|0
-Quanto e 4×18?|Matematica|1|72|64|56|69|0
-Quanto e 8×14?|Matematica|1|112|106|122|102|0
-Quanto e 32÷4?|Matematica|1|6|7|8|9|2
-Quanto e 144÷12?|Matematica|1|10|12|14|16|1
-Quanto e 11×11?|Matematica|1|111|121|131|101|1
+Quanto e 90/9?|Matematica|1|9|10|11|12|0
+Quanto e 3x27?|Matematica|2|81|72|90|93|0
+Quanto e 4x18?|Matematica|1|72|64|56|69|0
+Quanto e 8x14?|Matematica|1|112|106|122|102|0
+Quanto e 32/4?|Matematica|1|6|7|8|9|2
+Quanto e 144/12?|Matematica|1|10|12|14|16|1
+Quanto e 11x11?|Matematica|1|111|121|131|101|1
 Qual e a raiz cubica de 27?|Matematica|1|2|3|4|5|1
-Quanto e 6×17?|Matematica|1|102|97|112|88|0
+Quanto e 6x17?|Matematica|1|102|97|112|88|0
 Quanto e 19+28?|Matematica|1|37|46|47|48|1
-Quanto e 72÷6?|Matematica|1|10|11|12|13|2
-Quanto e 14×14?|Matematica|2|186|196|206|176|1
+Quanto e 72/6?|Matematica|1|10|11|12|13|2
+Quanto e 14x14?|Matematica|2|186|196|206|176|1
 Quanto e 50+39?|Matematica|1|79|89|69|90|1
-Quanto e 100÷25?|Matematica|1|4|5|6|7|0
-Quanto e 45÷9?|Matematica|1|4|5|6|7|1
-Quanto e 5×18?|Matematica|1|80|85|90|95|2
-Quanto e 17²?|Matematica|3|289|269|279|259|0
-Quanto e 13²?|Matematica|2|139|159|169|179|2
-Quanto e 9×6?|Matematica|1|45|54|63|64|1
-Quanto e 36÷3?|Matematica|1|10|11|12|13|2
-Quanto e 125÷5?|Matematica|1|20|25|30|35|1
-Quanto e 49÷7?|Matematica|1|5|6|7|8|1
-Quanto e 64÷4?|Matematica|1|14|15|16|17|2
-Qual e o valor de π aproximado?|Matematica|1|3.14|2.71|3.00|3.50|0
-Quanto e 30×4?|Matematica|1|100|110|120|90|2
-Quanto e 14×5?|Matematica|1|55|60|65|70|1
-Quanto e 3³?|Matematica|1|9|27|81|18|1
-Quanto e 10²?|Matematica|1|50|100|150|200|1
-Quanto e 7×12?|Matematica|1|84|72|96|88|0
-Quanto e 9×12?|Matematica|1|96|100|108|90|2
-Quanto e 8²?|Matematica|1|56|62|64|72|2
-Quanto e 16×3?|Matematica|1|48|36|64|32|0
-Quanto e 81÷9?|Matematica|1|8|9|10|11|1
-Quanto e 10×14?|Matematica|1|120|130|140|150|2
-Quanto e 6×19?|Matematica|2|114|124|104|94|0
-Quanto e 11×8?|Matematica|1|88|98|78|108|0
-
+Quanto e 100/25?|Matematica|1|4|5|6|7|0
+Quanto e 45/9?|Matematica|1|4|5|6|7|1
+Quanto e 5x18?|Matematica|1|80|85|90|95|2
+Quanto e 17^2?|Matematica|3|289|269|279|259|0
+Quanto e 13^2?|Matematica|2|139|159|169|179|2
+Quanto e 9x6?|Matematica|1|45|54|63|64|1
+Quanto e 36/3?|Matematica|1|10|11|12|13|2
+Quanto e 125/5?|Matematica|1|20|25|30|35|1
+Quanto e 49/7?|Matematica|1|5|6|7|8|1
+Quanto e 64/4?|Matematica|1|14|15|16|17|2
+Qual e o valor de pi aproximado?|Matematica|1|3.14|2.71|3.00|3.50|0
+Quanto e 30x4?|Matematica|1|100|110|120|90|2
+Quanto e 14x5?|Matematica|1|55|60|65|70|1
+Quanto e 3^3?|Matematica|1|9|27|81|18|1
+Quanto e 10^2?|Matematica|1|50|100|150|200|1
+Quanto e 7x12?|Matematica|1|84|72|96|88|0
+Quanto e 9x12?|Matematica|1|96|100|108|90|2
+Quanto e 8^2?|Matematica|1|56|62|64|72|2
+Quanto e 16x3?|Matematica|1|48|36|64|32|0
+Quanto e 81/9?|Matematica|1|8|9|10|11|1
+Quanto e 10x14?|Matematica|1|120|130|140|150|2
+Quanto e 6x19?|Matematica|2|114|124|104|94|0
+Quanto e 11x8?|Matematica|1|88|98|78|108|0
 
 Quem foi o primeiro rei da Inglaterra unificada?|Historia|2|William|Alfred|Edward|Henry|1
 Em que ano ocorreu a queda da Bastilha?|Historia|2|1779|1789|1799|1809|1
@@ -70,47 +69,44 @@ Quem foi o fundador do Isla?|Historia|1|Jesus|Maome|Abraao|Davi|1
 Quando ocorreu o Renascimento?|Historia|2|Seculo XV|Seculo XIII|Seculo XVIII|Seculo XVII|0
 Qual civilizacao criou a democracia?|Historia|1|Roma|Grecia|Egito|China|1
 
-
 A unidade de forca no SI e?|Fisica|1|Watt|Newton|Joule|Pascal|1
-A velocidade e calculada como?|Fisica|1|d/t|m×a|E/t|m×v|0
+A velocidade e calculada como?|Fisica|1|d/t|mxa|E/t|mxv|0
 Quem formulou as leis do movimento?|Fisica|1|Einstein|Newton|Galileu|Tesla|1
 A unidade de energia e?|Fisica|1|Watt|Newton|Joule|Ampere|2
-A aceleracao da gravidade na Terra e aprox.:|Fisica|1|8 m/s²|9.8 m/s²|10.5 m/s²|12 m/s²|1
-Forca e igual a?|Fisica|1|m/d|m×a|m−a|a/m|1
-A luz e um(a) ___?|Fisica|1|onda|particula|as duas|nenhuma|2
-Qual e a velocidade da luz?|Fisica|2|2×10⁸|3×10⁸|4×10⁸|3×10⁶|1
+A aceleracao da gravidade na Terra e aprox.:|Fisica|1|8 m/s2|9.8 m/s2|10.5 m/s2|12 m/s2|1
+Forca e igual a?|Fisica|1|m/d|mxa|m-a|a/m|1
+A luz e um(a)?|Fisica|1|onda|particula|as duas|nenhuma|2
+Qual e a velocidade da luz?|Fisica|2|2x10^8|3x10^8|4x10^8|3x10^6|1
 O trabalho e medido em?|Fisica|1|Watt|Joule|Pascal|Volt|1
 O som nao se propaga no(a):|Fisica|1|agua|ar|vacuo|metal|2
-A 1ª lei de Newton e a lei da?|Fisica|1|acao|inercia|energia|forca|1
+A 1a lei de Newton e a lei da?|Fisica|1|acao|inercia|energia|forca|1
 O peso depende da?|Fisica|1|massa|gravidade|velocidade|area|1
 O calor se move por?|Fisica|1|conducao|conveccao|radiacao|todas|3
 Qual e a unidade de pressao?|Fisica|1|Bar|Pascal|Joule|Newton|1
 O tempo e medido em?|Fisica|1|metros|horas|segundos|ohms|2
 Qual dessas e grandeza vetorial?|Fisica|2|massa|velocidade|tempo|energia|1
-A energia cinetica depende de?|Fisica|1|m×v²|m×a|a×t|d/t|0
+A energia cinetica depende de?|Fisica|1|mxv2|mxa|axt|d/t|0
 A eletricidade e medida em?|Fisica|1|Ampere|Watt|Joule|Newton|0
 A frequencia e medida em?|Fisica|1|Ohm|Hertz|Volt|Tesla|1
 A carga do eletron e negativa?|Fisica|1|sim|nao|depende|nenhuma|0
 A forca eletrica e descrita por?|Fisica|2|Faraday|Maxwell|Coulomb|Dirac|2
 O que e uma onda transversal?|Fisica|2|onda sonora|onda de luz|ambas|nenhuma|1
-A energia potencial e?|Fisica|1|mgh|mv²|m/t|ma|0
+A energia potencial e?|Fisica|1|mgh|mv2|m/t|ma|0
 A unidade de potencia e?|Fisica|1|Joule|Newton|Watt|Volt|2
 A luz branca e formada por?|Fisica|1|uma cor|duas|tres|todas as cores|3
 
-
-
 Qual e o simbolo do carbono?|Quimica|1|C|Ca|Co|Cu|0
 Qual e o simbolo da prata?|Quimica|1|Ag|Au|Pb|Pt|0
-O atomo e formado por eletrons, protons e ___?|Quimica|1|neutrons|moleculas|ions|atomos|0
+O atomo e formado por eletrons, protons e ?|Quimica|1|neutrons|moleculas|ions|atomos|0
 O pH acido e menor que?|Quimica|1|5|6|7|8|2
-O sal de cozinha e o composto ___?|Quimica|1|HCl|NaCl|KCl|CaCl|1
+O sal de cozinha e o composto ?|Quimica|1|HCl|NaCl|KCl|CaCl|1
 Qual e o gas produzido na fotossintese?|Quimica|1|CO2|O2|N2|H2|1
 Uma molecula de agua tem quantos hidrogenios?|Quimica|1|1|2|3|4|1
 Qual e o simbolo do ferro?|Quimica|1|Fe|Ir|F|Fr|0
 O que e uma base?|Quimica|1|pH<7|pH>7|Metal|Acido|1
 Qual dessas e uma ligacao covalente?|Quimica|2|NaCl|H2O|Fe2O3|CuSO4|1
 O que e uma solucao?|Quimica|1|Mistura homogenea|Mistura heterogenea|Acido forte|Base fraca|0
-Qual e o estado da agua a 120ºC na pressao normal?|Quimica|1|Solido|Liquido|Gasoso|Plasma|2
+Qual e o estado da agua a 120C na pressao normal?|Quimica|1|Solido|Liquido|Gasoso|Plasma|2
 O que e neutralizacao?|Quimica|2|Acido + base|Metal + agua|Gas + gas|Sal + agua|0
 Qual e o gas do efeito estufa mais abundante?|Quimica|2|O2|CO2|CH4|N2|1
 Qual e a formula da glicose?|Quimica|3|C6H12O6|C2H5OH|CO2|H2O|0
@@ -123,9 +119,7 @@ O cloro e um(a):|Quimica|1|Metal|Nao metal|Gas nobre|Metal alcalino|1
 Qual e o nome da tabela dos elementos?|Quimica|1|Tabela periodica|Tabela quimica|Tabela molecular|Tabela atomica|0
 A agua e considerada um(a):|Quimica|1|Acido|Base|Oxido|Composto|3
 Qual e o principal componente do ar?|Quimica|1|O2|N2|CO2|H2|1
-O etanol e um tipo de ___?|Quimica|1|Acido|Base|Alcool|Sal|2
-
-
+O etanol e um tipo de ?|Quimica|1|Acido|Base|Alcool|Sal|2
 
 O que e celula?|Biologia|1|Menor unidade viva|Molecula|Tecido|Orgao|0
 O DNA esta localizado principalmente no?|Biologia|1|Ribossomo|Citoplasma|Nucleo|Mitocondria|2
@@ -142,7 +136,7 @@ A mitose serve para?|Biologia|1|Reproducao celular|Produzir energia|Transporte|R
 O cerebro e parte do sistema?|Biologia|1|Digestorio|Endocrino|Nervoso|Circulatorio|2
 Os fungos sao classificados como?|Biologia|1|Animais|Plantas|Eucariontes|Procariontes|2
 A insulina e produzida no?|Biologia|1|Figado|Pancreas|Estomago|Coracao|1
-O sangue e composto por plasma e ___?|Biologia|1|Ar|Celulas|Agua|Vasos|1
+O sangue e composto por plasma e ?|Biologia|1|Ar|Celulas|Agua|Vasos|1
 A selecao natural foi proposta por?|Biologia|2|Newton|Darwin|Pascal|Lamarck|1
 A hemoglobina transporta?|Biologia|1|Oxigenio|Glicose|Agua|Sal|0
 Mamiferos tem?|Biologia|1|Penas|Pelos|Escamas|Exoesqueleto|1
@@ -151,9 +145,7 @@ O RNA e responsavel por?|Biologia|2|Guardar energia|Sintetizar proteinas|Produzi
 As bacterias sao?|Biologia|1|Eucariontes|Procariontes|Animais|Fungos|1
 A fotossintese produz?|Biologia|1|CO2|O2|H2O|ATP|1
 A mitocondria e responsavel por produzir?|Biologia|1|Luz|Som|Energia|Agua|2
-O reino animal e composto por seres ___?|Biologia|1|Autotroficos|Heterotroficos|Procariontes|Fungos|1
-
-
+O reino animal e composto por seres ?|Biologia|1|Autotroficos|Heterotroficos|Procariontes|Fungos|1
 
 Qual e o maior continente?|Geografia|1|Asia|Africa|Europa|America|0
 Qual e o maior oceano do mundo?|Geografia|1|Indico|Atlantico|Pacifico|Artico|2
@@ -181,8 +173,6 @@ Qual e a placa tectonica onde fica o Brasil?|Geografia|2|Sul-Americana|Nazca|Car
 Qual e o bioma predominante no Norte do Brasil?|Geografia|1|Caatinga|Pampa|Amazonia|Cerrado|2
 O Brasil e dividido em quantas regioes?|Geografia|1|4|5|6|7|1
 
-
-
 Qual e a traducao de dog?|Ingles|1|Cachorro|Gato|Pato|Coelho|0
 Qual e a traducao de blue?|Ingles|1|Vermelho|Azul|Amarelo|Verde|1
 Qual e a traducao de run?|Ingles|1|Comer|Correr|Dormir|Beber|1
@@ -196,15 +186,4 @@ Qual e a traducao de cat?|Ingles|1|Cavalo|Cachorro|Gato|Pato|2
 Qual e a traducao de big?|Ingles|1|Pequeno|Grande|Lento|Fraco|1
 Qual e a traducao de small?|Ingles|1|Grande|Pequeno|Rapido|Forte|1
 Qual e a traducao de school?|Ingles|1|Sala|Carro|Escola|Cidade|2
-Qual e a traducao de yellow?|Ingles|1|Verde|Azul|Amarelo|Vermelho|2
-Qual e a traducao de turtle?|Ingles|2|Sapo|Jacare|Tartaruga|Tubarao|2
-Qual e a traducao de happy?|Ingles|1|Triste|Bravo|Feliz|Cansado|2
-Qual e a traducao de slow?|Ingles|1|Rapido|Devagar|Forte|Cansado|1
-Qual e a traducao de cold?|Ingles|1|Frio|Calor|Vidro|Agua|0
-Qual e a traducao de hot?|Ingles|1|Frio|Quente|Gelado|Pesado|1
-Qual e a traducao de money?|Ingles|1|Dinheiro|Fogo|Sal|Jogo|0
-Qual e a traducao de night?|Ingles|1|Meio-dia|Noite|Tarde|Manha|1
-Qual e a traducao de morning?|Ingles|1|Tarde|Manha|Noite|Anoitecer|1
-Qual e a traducao de apple?|Ingles|1|Banana|Maca|Pera|Uva|1
-Qual e a traducao de doghouse?|Ingles|2|Casinha de cachorro|Casinha de gato|Casinha de passaro|Quintal|0
-Qual e a traducao de goodbye?|Ingles|1|Ola|Adeus|Obrigado|Sim|1
+Qual e a traducao de yellow?|Ingles|1|Verde|Azul|Amarelo|Preto|2
